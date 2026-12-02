@@ -1,12 +1,12 @@
 {
-  "title": "Client outbound",
+  "title": "Wunder Talent Outbound",
   "subtitle": "Campaigns refreshed every two days. Opens are not tracked or counted, on purpose.",
-  "platform": "instantly",
+  "platform": "plusvibe",
   "goal_positive_pct": 2,
+  "name_filter": "Wunder Talent",
   "groups": [
-    {"key": "client", "label": "Campaign by campaign", "match": "^Client ", "primary": true},
-    {"key": "recruiting", "label": "Recruiting", "match": "^Recruiting ", "drafts_as_waiting": true}
+    {"key": "wt", "label": "Campaign by campaign", "match": "^(Matt|Jay) ", "primary": true}
   ],
-  "strip": ["^(Client|Recruiting) \\d+ ", " \\([A-Za-z]+\\)$"],
-  "plusvibe_workspace_id": ""
+  "strip": [],
+  "plusvibe_workspace_id": "6966da135cc8e24f02d27c84"
 }
