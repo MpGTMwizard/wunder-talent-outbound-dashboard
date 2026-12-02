@@ -1,0 +1,12 @@
+[
+ {
+  "date": "2026-12-02",
+  "leads": 15862,
+  "reached": 11803,
+  "emails_sent": 26186,
+  "replies": 230,
+  "positive": 63,
+  "bounced": 390,
+  "unsubscribed": 0
+ }
+]

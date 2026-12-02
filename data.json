@@ -1,0 +1,117 @@
+{
+ "updated": "2026-12-02T13:21:20Z",
+ "config": {
+  "title": "Wunder Talent Outbound",
+  "subtitle": "Campaigns refreshed every two days. Opens are not tracked or counted, on purpose.",
+  "goal_positive_pct": 2,
+  "groups": [
+   {
+    "key": "wt",
+    "label": "Campaign by campaign",
+    "primary": true,
+    "drafts_as_waiting": null
+   }
+  ]
+ },
+ "total": {
+  "leads": 15862,
+  "reached": 11803,
+  "emails_sent": 26186,
+  "replies": 230,
+  "positive": 63,
+  "bounced": 390,
+  "unsubscribed": 0
+ },
+ "campaigns": [
+  {
+   "name": "Jay EU",
+   "status": "live",
+   "leads": 864,
+   "reached": 78,
+   "emails_sent": 78,
+   "replies": 1,
+   "positive": 0,
+   "not_interested": 0,
+   "bounced": 0,
+   "unsubscribed": 0,
+   "ab": [],
+   "group": "wt",
+   "order": 999
+  },
+  {
+   "name": "Jay UK",
+   "status": "live",
+   "leads": 3039,
+   "reached": 2854,
+   "emails_sent": 6768,
+   "replies": 72,
+   "positive": 14,
+   "not_interested": 0,
+   "bounced": 119,
+   "unsubscribed": 0,
+   "ab": [],
+   "group": "wt",
+   "order": 999
+  },
+  {
+   "name": "Jay US",
+   "status": "live",
+   "leads": 4827,
+   "reached": 3089,
+   "emails_sent": 6049,
+   "replies": 36,
+   "positive": 12,
+   "not_interested": 0,
+   "bounced": 78,
+   "unsubscribed": 0,
+   "ab": [],
+   "group": "wt",
+   "order": 999
+  },
+  {
+   "name": "Matt EU",
+   "status": "live",
+   "leads": 431,
+   "reached": 77,
+   "emails_sent": 77,
+   "replies": 0,
+   "positive": 0,
+   "not_interested": 0,
+   "bounced": 1,
+   "unsubscribed": 0,
+   "ab": [],
+   "group": "wt",
+   "order": 999
+  },
+  {
+   "name": "Matt UK",
+   "status": "live",
+   "leads": 2520,
+   "reached": 2374,
+   "emails_sent": 6717,
+   "replies": 66,
+   "positive": 22,
+   "not_interested": 0,
+   "bounced": 109,
+   "unsubscribed": 0,
+   "ab": [],
+   "group": "wt",
+   "order": 999
+  },
+  {
+   "name": "Matt US",
+   "status": "live",
+   "leads": 4181,
+   "reached": 3331,
+   "emails_sent": 6497,
+   "replies": 55,
+   "positive": 15,
+   "not_interested": 0,
+   "bounced": 83,
+   "unsubscribed": 0,
+   "ab": [],
+   "group": "wt",
+   "order": 999
+  }
+ ]
+}
