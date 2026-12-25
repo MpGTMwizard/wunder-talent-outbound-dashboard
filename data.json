@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:27:26Z",
+ "updated": "2026-12-25T19:12:13Z",
  "config": {
   "title": "Wunder Talent Outbound",
   "subtitle": "Campaigns refreshed every two days. Opens are not tracked or counted, on purpose.",
@@ -17,8 +17,8 @@
   "leads": 16278,
   "reached": 15144,
   "emails_sent": 32388,
-  "replies": 284,
-  "positive": 67,
+  "replies": 285,
+  "positive": 68,
   "bounced": 435,
   "unsubscribed": 0
  },
@@ -104,8 +104,8 @@
    "leads": 4181,
    "reached": 4055,
    "emails_sent": 7476,
-   "replies": 65,
-   "positive": 17,
+   "replies": 66,
+   "positive": 18,
    "not_interested": 0,
    "bounced": 94,
    "unsubscribed": 0,
